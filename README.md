@@ -18,4 +18,4 @@ Projeto desenvolvido em Excel com foco em análise de dados e visualização.
 - Há variações significativas ao longo do período analisado
 
 ## 📷 Dashboard
-![Dashboard](NOME-DA-IMAGEM.png)
+![Dashboard](dashboard-vendas.png)
